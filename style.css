@@ -1,0 +1,263 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #061b3a, #0f4c81, #1d9bf0);
+  background-size: 300% 300%;
+  animation: fondoAnimado 10s infinite alternate;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+}
+
+@keyframes fondoAnimado {
+  from { background-position: left; }
+  to { background-position: right; }
+}
+
+.logo-fondo {
+  position: fixed;
+  top: 50%;
+  left: 25px;
+  height: 90vh;
+  opacity: 0.10;
+  transform: translateY(-50%);
+  z-index: 0;
+  pointer-events: none;
+}
+
+.login-card,
+.form-card {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  background: rgba(255,255,255,0.96);
+  border-radius: 25px;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.35);
+  animation: entrada 0.8s ease;
+}
+
+.login-card {
+  max-width: 430px;
+  padding: 35px;
+  text-align: center;
+}
+
+.form-card {
+  max-width: 900px;
+  padding: 30px;
+}
+
+@keyframes entrada {
+  from {
+    opacity: 0;
+    transform: translateY(40px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+
+.escudo {
+  width: 115px;
+  height: 115px;
+  object-fit: contain;
+  animation: flotar 3s infinite ease-in-out;
+}
+
+@keyframes flotar {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+.encabezado {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: linear-gradient(135deg, #0f4c81, #1d9bf0);
+  padding: 20px;
+  border-radius: 18px;
+  color: white;
+}
+
+.escudo-header {
+  width: 95px;
+  height: 95px;
+  object-fit: contain;
+  background: white;
+  border-radius: 14px;
+  padding: 6px;
+}
+
+h1 {
+  margin: 10px 0 5px;
+  color: #0f4c81;
+  font-size: 25px;
+}
+
+.encabezado h1 {
+  color: white;
+  margin: 0;
+}
+
+h2 {
+  color: #2563eb;
+  font-size: 18px;
+  margin: 5px 0 15px;
+}
+
+.encabezado h2 {
+  color: #dbeafe;
+  margin: 8px 0 0;
+}
+
+.intro {
+  text-align: center;
+  color: #444;
+  line-height: 1.5;
+}
+
+.usuario-box {
+  background: #eef6ff;
+  border-left: 5px solid #2563eb;
+  padding: 15px;
+  border-radius: 14px;
+  margin: 20px 0;
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 20px;
+}
+
+.full {
+  grid-column: span 2;
+}
+
+label {
+  font-weight: bold;
+  color: #1e293b;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 14px;
+  margin: 7px 0 18px;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  font-size: 15px;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 4px rgba(37,99,235,0.15);
+}
+
+button {
+  border: none;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.btn-principal {
+  width: 100%;
+  padding: 15px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #2563eb, #0f4c81);
+  color: white;
+  font-size: 17px;
+  font-weight: bold;
+}
+
+.btn-principal:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(37,99,235,0.35);
+}
+
+.btn-secundario {
+  padding: 10px 16px;
+  border-radius: 10px;
+  background: #e2e8f0;
+  color: #0f172a;
+}
+
+.mensaje {
+  padding: 14px;
+  border-radius: 12px;
+  margin: 15px 0;
+  text-align: center;
+}
+
+.exito {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.error {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.info {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.oculto {
+  display: none;
+}
+
+@media (max-width: 700px) {
+  body {
+    align-items: flex-start;
+    padding: 15px;
+  }
+
+  .login-card,
+  .form-card {
+    padding: 20px;
+    border-radius: 20px;
+  }
+
+  .encabezado {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .full {
+    grid-column: span 1;
+  }
+
+  h1 {
+    font-size: 20px;
+  }
+
+  .encabezado h1 {
+    font-size: 19px;
+  }
+
+  .logo-fondo {
+    left: 50%;
+    height: 80vh;
+    transform: translate(-50%, -50%);
+  }
+}

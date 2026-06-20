@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registro Biblioteca UMB</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <img src="logo de la universidad UMB.jpeg" class="logo-fondo" alt="Logo UMB">
+
+  <main class="form-card">
+    <header class="encabezado">
+      <img src="Escudo de la universidad UMB.jpeg" class="escudo-header" alt="Escudo UMB">
+      <div>
+        <h1>BIENVENIDOS A LA BIBLIOTECA ESPECIALIZADA</h1>
+        <h2>UNIVERSIDAD MAYOR DE BELGEC</h2>
+      </div>
+    </header>
+
+    <p class="intro">
+      Registra tu ingreso a la biblioteca para acceder a los servicios de consulta,
+      préstamo de libros, investigación académica y apoyo bibliográfico.
+    </p>
+
+    <section class="usuario-box">
+      <div>
+        <strong>Correo:</strong>
+        <span id="correoUsuario"></span>
+      </div>
+      <button id="logoutBtn" class="btn-secundario">Cambiar cuenta</button>
+    </section>
+
+    <div id="mensaje" class="mensaje oculto"></div>
+
+    <form id="registroForm">
+      <div class="grid">
+
+        <div>
+          <label>Nombre Completo *</label>
+          <input type="text" id="nombre" required placeholder="Ej: Juan Pérez">
+        </div>
+
+        <div>
+          <label>Número de Carnet / Identidad *</label>
+          <input type="text" id="carnet" required placeholder="Ej: 12345678">
+        </div>
+
+        <div>
+          <label>Tipo de Usuario *</label>
+          <select id="tipoUsuario" required>
+            <option value="">Seleccionar</option>
+            <option>Estudiante Universitario</option>
+            <option>Docente</option>
+            <option>Investigador</option>
+            <option>Administrativo</option>
+            <option>Visitante</option>
+            <option>Otro</option>
+          </select>
+        </div>
+
+        <div>
+          <label>Carrera / Área Académica *</label>
+          <select id="carrera" required>
+            <option value="">Seleccionar</option>
+
+            <option>Ingeniería de Sistemas</option>
+            <option>Ingeniería Informática</option>
+            <option>Ingeniería Civil</option>
+            <option>Ingeniería Industrial</option>
+            <option>Ingeniería Comercial</option>
+            <option>Ingeniería Financiera</option>
+            <option>Ingeniería Biomédica</option>
+            <option>Ingeniería Ambiental</option>
+            <option>Ingeniería Electrónica</option>
+            <option>Ingeniería Eléctrica</option>
+            <option>Ingeniería Mecánica</option>
+            <option>Ingeniería Mecatrónica</option>
+            <option>Ingeniería Petrolera</option>
+            <option>Ingeniería Química</option>
+            <option>Ingeniería Agroindustrial</option>
+            <option>Ingeniería de Alimentos</option>
+            <option>Ingeniería en Telecomunicaciones</option>
+
+            <option>Arquitectura</option>
+            <option>Diseño Gráfico</option>
+            <option>Diseño de Interiores</option>
+
+            <option>Administración de Empresas</option>
+            <option>Contaduría Pública</option>
+            <option>Auditoría</option>
+            <option>Economía</option>
+            <option>Marketing y Publicidad</option>
+            <option>Comercio Internacional</option>
+
+            <option>Derecho</option>
+            <option>Ciencias Políticas</option>
+
+            <option>Medicina</option>
+            <option>Enfermería</option>
+            <option>Odontología</option>
+            <option>Bioquímica y Farmacia</option>
+            <option>Fisioterapia y Kinesiología</option>
+            <option>Nutrición y Dietética</option>
+
+            <option>Psicología</option>
+            <option>Comunicación Social</option>
+            <option>Trabajo Social</option>
+            <option>Educación</option>
+            <option>Pedagogía</option>
+
+            <option>Turismo y Hotelería</option>
+            <option>Gastronomía</option>
+
+            <option>Otra carrera</option>
+          </select>
+        </div>
+
+        <div class="full">
+          <label>Servicio Bibliotecario que Requiere *</label>
+          <select id="servicio" required>
+            <option value="">Seleccionar</option>
+            <option>Consulta de libros en sala</option>
+            <option>Préstamo de libros</option>
+            <option>Devolución de libros</option>
+            <option>Renovación de préstamo</option>
+            <option>Búsqueda de material bibliográfico</option>
+            <option>Investigación académica</option>
+            <option>Lectura en sala</option>
+            <option>Apoyo para tesis o proyecto</option>
+            <option>Consulta de revistas, artículos o documentos</option>
+            <option>Otro servicio bibliotecario</option>
+          </select>
+        </div>
+
+      </div>
+
+      <button type="submit" id="btnEnviar" class="btn-principal">
+        Enviar registro
+      </button>
+    </form>
+  </main>
+
+  <script type="module" src="formulario.js"></script>
+</body>
+</html>
